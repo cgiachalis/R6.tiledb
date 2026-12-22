@@ -135,7 +135,7 @@ TileDBObject <- R6::R6Class(
     #' @return
     #'  - For scalar key, it returns the key metadata value; if nothing is found
     #'   it returns `NULL`
-    #'  - For character vector, it returns `list` of metadata with valid keys only;
+    #'  - For character vector, it returns a `list` of metadata with valid keys only;
     #'   if nothing is found it returns an empty `list`
     #'  - For `NULL` (default), it returns a list of all metadata
     #'
@@ -272,7 +272,6 @@ TileDBObject <- R6::R6Class(
           self$close()
 
           if (objtype == "GROUP") {
-
             private$.tiledb_ctx <- .set_group_timestamps(private$.tiledb_ctx, .time_stamp)
           }
 
@@ -538,14 +537,14 @@ TileDBObject <- R6::R6Class(
     # param x status flag, use "permit" to escape abort
     # param method A character describing the method
     #
-    check_internal_use = function(x, method) {
-      if (is.null(x) || x != "permit") {
-        cli::cli_abort(
-          c(paste(cli::col_br_blue("{.arg {deparse(substitute(method))}}"),  "method is for internal use only."),
-            "i" = "Please use a subclass or factory method."),
-          call = NULL)
-      }
-    },
+    # check_internal_use = function(x, method) {
+    #   if (is.null(x) || x != "permit") {
+    #     cli::cli_abort(
+    #       c(paste(cli::col_br_blue("{.arg {deparse(substitute(method))}}"),  "method is for internal use only."),
+    #         "i" = "Please use a subclass or factory method."),
+    #       call = NULL)
+    #   }
+    # },
 
     # @description Checks metadata input list. Intended for set_metadata()
     #

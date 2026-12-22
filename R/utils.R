@@ -206,7 +206,12 @@ new_context <- function(cfg = NULL) {
 #' @keywords internal
 #'
 #' @export
-new_vfs <- function(ctx = new_context()) {
+new_vfs <- function(ctx) {
+
+  if (missing(ctx)) {
+    ctx <- new_context()
+  }
+
   ptr <- .libtiledb_vfs(ctx@ptr)
   vfs <- new("tiledb_vfs", ptr = ptr)
 
