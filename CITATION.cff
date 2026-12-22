@@ -8,7 +8,7 @@ message: 'To cite package "R6.tiledb" in publications use:'
 type: software
 license: MIT
 title: 'R6.tiledb: R6 Classes for TileDB Arrays and Groups'
-version: 0.3.6
+version: 0.3.7
 abstract: Provides foundational R6 classes to interface with 'TileDB' storage engine
   using 'tiledb' package. The goal is to offer a set of minimum classes based on the
   R6 object oriented system in order to make it easier to work with 'TileDB' Arrays
@@ -20,7 +20,7 @@ authors:
   email: 26255858+cgiachalis@users.noreply.github.com
 repository-code: https://github.com/cgiachalis/R6.tiledb
 url: https://cgiachalis.github.io/R6.tiledb/
-date-released: '2026-10-30'
+date-released: '2026-12-22'
 contact:
 - family-names: Giachalis
   given-names: Constantinos
@@ -46,8 +46,7 @@ references:
   doi: 10.32614/R.manuals
   version: '>= 4.4.0'
 - type: software
-  title: bit64
-  abstract: 'bit64: A S3 Class for Vectors of 64bit Integers'
+  title: 'bit64: A S3 Class for Vectors of 64bit Integers'
   notes: Imports
   url: https://bit64.r-lib.org
   repository: https://CRAN.R-project.org/package=bit64
@@ -60,8 +59,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.bit64
 - type: software
-  title: cli
-  abstract: 'cli: Helpers for Developing Command Line Interfaces'
+  title: 'cli: Helpers for Developing Command Line Interfaces'
   notes: Imports
   url: https://cli.r-lib.org
   repository: https://CRAN.R-project.org/package=cli
@@ -72,8 +70,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.cli
 - type: software
-  title: fs
-  abstract: 'fs: Cross-Platform File System Operations Based on ''libuv'''
+  title: 'fs: Cross-Platform File System Operations Based on ''libuv'''
   notes: Imports
   url: https://fs.r-lib.org
   repository: https://CRAN.R-project.org/package=fs
@@ -87,8 +84,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.fs
 - type: software
-  title: methods
-  abstract: 'R: A Language and Environment for Statistical Computing'
+  title: 'R: A Language and Environment for Statistical Computing'
   notes: Imports
   authors:
   - name: R Core Team
@@ -100,8 +96,7 @@ references:
   year: '2026'
   doi: 10.32614/R.manuals
 - type: software
-  title: R6
-  abstract: 'R6: Encapsulated Classes with Reference Semantics'
+  title: 'R6: Encapsulated Classes with Reference Semantics'
   notes: Imports
   url: https://r6.r-lib.org
   repository: https://CRAN.R-project.org/package=R6
@@ -109,11 +104,10 @@ references:
   - family-names: Chang
     given-names: Winston
     email: winston@posit.co
-  year: '2026'
+  year: '2025'
   doi: 10.32614/CRAN.package.R6
 - type: software
-  title: spdl
-  abstract: 'spdl: Easier Use of ''RcppSpdlog'' Functions via Wrapper'
+  title: 'spdl: Easier Use of ''RcppSpdlog'' Functions via Wrapper'
   notes: Imports
   url: https://github.com/eddelbuettel/spdl
   repository: https://CRAN.R-project.org/package=spdl
@@ -121,11 +115,10 @@ references:
   - family-names: Eddelbuettel
     given-names: Dirk
     email: edd@debian.org
-  year: '2026'
+  year: '2023'
   doi: 10.32614/CRAN.package.spdl
 - type: software
-  title: tiledb
-  abstract: 'tiledb: Modern Database Engine for Complex Data Based on Multi-Dimensional
+  title: 'tiledb: Modern Database Engine for Complex Data Based on Multi-Dimensional
     Arrays'
   notes: Imports
   url: https://tiledb-inc.github.io/TileDB-R/
@@ -136,8 +129,7 @@ references:
   doi: 10.32614/CRAN.package.tiledb
   version: '>= 0.33.0'
 - type: software
-  title: litedown
-  abstract: 'litedown: A Lightweight Version of R Markdown'
+  title: 'litedown: A Lightweight Version of R Markdown'
   notes: Suggests
   url: https://github.com/yihui/litedown
   repository: https://CRAN.R-project.org/package=litedown
@@ -149,8 +141,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.litedown
 - type: software
-  title: mirai
-  abstract: 'mirai: Minimalist Async Evaluation Framework for R'
+  title: 'mirai: Minimalist Async Evaluation Framework for R'
   notes: Suggests
   url: https://mirai.r-lib.org
   repository: https://CRAN.R-project.org/package=mirai
@@ -163,8 +154,7 @@ references:
   doi: 10.32614/CRAN.package.mirai
   version: '>= 2.4.0'
 - type: software
-  title: data.table
-  abstract: 'data.table: Extension of `data.frame`'
+  title: 'data.table: Extension of `data.frame`'
   notes: Suggests
   url: https://r-datatable.com
   repository: https://CRAN.R-project.org/package=data.table
@@ -200,8 +190,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.data.table
 - type: software
-  title: nanotime
-  abstract: 'nanotime: Nanosecond-Resolution Time Support for R'
+  title: 'nanotime: Nanosecond-Resolution Time Support for R'
   notes: Suggests
   url: https://eddelbuettel.github.io/nanotime/
   repository: https://CRAN.R-project.org/package=nanotime
@@ -215,8 +204,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.nanotime
 - type: software
-  title: spelling
-  abstract: 'spelling: Tools for Spell Checking in R'
+  title: 'spelling: Tools for Spell Checking in R'
   notes: Suggests
   url: https://ropensci.r-universe.dev/spelling
   repository: https://CRAN.R-project.org/package=spelling
@@ -228,11 +216,10 @@ references:
   - family-names: Hester
     given-names: Jim
     email: james.hester@rstudio.com
-  year: '2026'
+  year: '2025'
   doi: 10.32614/CRAN.package.spelling
 - type: software
-  title: testthat
-  abstract: 'testthat: Unit Testing for R'
+  title: 'testthat: Unit Testing for R'
   notes: Suggests
   url: https://testthat.r-lib.org
   repository: https://CRAN.R-project.org/package=testthat
@@ -244,8 +231,7 @@ references:
   doi: 10.32614/CRAN.package.testthat
   version: '>= 3.0.0'
 - type: software
-  title: withr
-  abstract: 'withr: Run Code ''With'' Temporarily Modified Global State'
+  title: 'withr: Run Code ''With'' Temporarily Modified Global State'
   notes: Suggests
   url: https://withr.r-lib.org
   repository: https://CRAN.R-project.org/package=withr
