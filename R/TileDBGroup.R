@@ -81,7 +81,7 @@ TileDBGroup <- R6::R6Class(
     #' @description Close the group object.
     #'
     #' All instantiated group members will be closed if opened, and before
-    #' closing the group object.
+    #' closing the group object. Also, the group time-stamps will be reset.
     #'
     #' @return The object, invisibly.
     #'
@@ -212,8 +212,6 @@ TileDBGroup <- R6::R6Class(
     #' @return A `data.frame` with columns `name`, `type`, and `uri`.
     #'
     get_members_df = function(type = c("ALL", "GROUP", "ARRAY")) {
-
-      private$check_object_exists()
 
       type <- match.arg(type)
 
@@ -514,7 +512,7 @@ TileDBGroup <- R6::R6Class(
     #' @field members Access the `list` of group members.
     #'
     #' If TileDB group object is closed, it will be opened to get members and
-    #' close on exit.
+    #' closed on exit.
     #'
     members = function(value) {
 

@@ -98,6 +98,8 @@ When a time-stamp is specified, it will be effective in \code{"READ"} mode  only
 \if{latex}{\out{\hypertarget{method-TileDBArray-close}{}}}
 \subsection{\code{TileDBArray$close()}}{
   Close the object.
+
+Note that the array time-stamps will be reset.
   \subsection{Usage}{
     \if{html}{\out{<div class="r">}}
     \preformatted{TileDBArray$close()}
@@ -114,7 +116,9 @@ When a time-stamp is specified, it will be effective in \code{"READ"} mode  only
 \subsection{\code{TileDBArray$tiledb_array()}}{
   Return a \link[tiledb:tiledb_array]{tiledb::tiledb_array} object.
 
-If a \code{query_type} not provided then it will be inherited from class
+It constructs a \link[tiledb:tiledb_array]{tiledb::tiledb_array} object on a new array handle.
+
+If a \code{query_type} not provided, it will be inherited from class
 mode; in case the class mode is \code{"CLOSED"}, then the query type
 defaults to \code{"READ"}.
   \subsection{Usage}{

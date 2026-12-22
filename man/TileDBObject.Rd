@@ -183,7 +183,7 @@ it returns all metadata.}
     \itemize{
 \item For scalar key, it returns the key metadata value; if nothing is found
 it returns \code{NULL}
-\item For character vector, it returns \code{list} of metadata with valid keys only;
+\item For character vector, it returns a \code{list} of metadata with valid keys only;
 if nothing is found it returns an empty \code{list}
 \item For \code{NULL} (default), it returns a list of all metadata
 }

@@ -119,6 +119,8 @@ TileDBArray <- R6::R6Class(
 
     #' @description Close the object.
     #'
+    #' Note that the array time-stamps will be reset.
+    #'
     #' @return The object, invisibly.
     #'
     close = function() {
@@ -131,7 +133,7 @@ TileDBArray <- R6::R6Class(
 
         private$.mode <- "CLOSED"
 
-        # Reset to default
+        # Reset to default timestamps
         private$.tiledb_timestamp <- set_tiledb_timestamp()
       }
 
@@ -140,7 +142,9 @@ TileDBArray <- R6::R6Class(
 
     #' @description Return a [tiledb::tiledb_array] object.
     #'
-    #' If a `query_type` not provided then it will be inherited from class
+    #' It constructs a [tiledb::tiledb_array] object on a new array handle.
+    #'
+    #' If a `query_type` not provided, it will be inherited from class
     #' mode; in case the class mode is `"CLOSED"`, then the query type
     #' defaults to `"READ"`.
     #'

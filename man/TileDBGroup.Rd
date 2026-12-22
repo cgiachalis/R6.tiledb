@@ -34,7 +34,7 @@ A new \code{TileDBGroup} instance is initialized using the \code{new()} method:
     \item{\code{members}}{Access the \code{list} of group members.
 
 If TileDB group object is closed, it will be opened to get members and
-close on exit.}
+closed on exit.}
   }
   \if{html}{\out{</div>}}
 }
@@ -120,7 +120,7 @@ close on exit.}
   Close the group object.
 
 All instantiated group members will be closed if opened, and before
-closing the group object.
+closing the group object. Also, the group time-stamps will be reset.
   \subsection{Usage}{
     \if{html}{\out{<div class="r">}}
     \preformatted{TileDBGroup$close()}

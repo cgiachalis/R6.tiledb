@@ -225,12 +225,16 @@ TileDBFragments <- R6::R6Class(
           call = NULL)
       }
 
-      arr <- tiledb::tiledb_array(self$uri, keep_open = FALSE, ctx = private$.tiledb_ctx)
+      .arr <- tiledb::tiledb_array(self$uri, keep_open = FALSE, ctx = private$.tiledb_ctx)
 
-      tiledb::tiledb_array_delete_fragments(arr,
+      tiledb::tiledb_array_delete_fragments(.arr,
                                             ts_start = start_time[1],
                                             ts_end = end_time[2],
                                             ctx = private$.tiledb_ctx)
+
+      # Array handle is open for delete
+      .arr <- tiledb::tiledb_array_close(.arr)
+
       self$reload_finfo()
 
       private$log_debug0("delete_fragment_range", "Fragments in the range <{},{}> deleted successfully", start_time, end_time)
@@ -254,11 +258,15 @@ TileDBFragments <- R6::R6Class(
         cli::cli_abort("{.arg {deparse(substitute(frag_uris))}} should be a character vector.", call = NULL)
       }
 
-      arr <- tiledb::tiledb_array(self$uri, keep_open = FALSE, ctx = private$.tiledb_ctx)
+      .arr <- tiledb::tiledb_array(self$uri, keep_open = FALSE, ctx = private$.tiledb_ctx)
 
-      tiledb::tiledb_array_delete_fragments_list(arr,
+      tiledb::tiledb_array_delete_fragments_list(.arr,
                                                  fragments = frag_uris,
                                                  ctx = private$.tiledb_ctx)
+
+      # Array handle is open for delete
+      .arr <- tiledb::tiledb_array_close(.arr)
+
       self$reload_finfo()
 
       private$log_debug0("delete_fragment_list", "Fragment list deleted successfully")
@@ -296,11 +304,15 @@ TileDBFragments <- R6::R6Class(
 
       old_frags <- furis$URI[n]
 
-      arr <- tiledb::tiledb_array(self$uri, keep_open = FALSE, ctx = private$.tiledb_ctx)
+      .arr <- tiledb::tiledb_array(self$uri, keep_open = FALSE, ctx = private$.tiledb_ctx)
 
-      tiledb::tiledb_array_delete_fragments_list(arr,
+      tiledb::tiledb_array_delete_fragments_list(.arr,
                                                  fragments = old_frags,
                                                  ctx = private$.tiledb_ctx)
+
+      # Array handle is open for delete
+      .arr <- tiledb::tiledb_array_close(.arr)
+
       self$reload_finfo()
 
       private$log_debug0(" delete_fragment", "#{} fragment deleted successfully", n)

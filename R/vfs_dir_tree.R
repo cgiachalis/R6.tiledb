@@ -40,6 +40,7 @@
 #' @param recursive Should it recurse fully? Defaults to `TRUE`.
 #' @param vfs A [tiledb::tiledb_vfs()] object. If `NULL`
 #' (default) will create a new VFS object.
+#' @param ctx Optional [tiledb::tiledb_ctx()] object.
 #'
 #' @returns A character vector with file paths, invisibly.
 #'
@@ -59,14 +60,14 @@
 #' # Print directory contents
 #' arrobj$dir_tree()
 #' }
-vfs_dir_tree <- function(uri, recursive = TRUE, vfs = NULL) {
+vfs_dir_tree <- function(uri, recursive = TRUE, vfs = NULL, ctx = tiledb::tiledb_get_context()) {
 
   if (is.null(vfs)) {
     vfs <- new_vfs()
   }
 
   if (recursive) {
-    v <- tiledb::tiledb_vfs_ls_recursive(uri, vfs = vfs)$path
+    v <- tiledb::tiledb_vfs_ls_recursive(uri, vfs = vfs, ctx = ctx)$path
   } else {
     v <- tiledb::tiledb_vfs_ls(uri, vfs = vfs)
   }

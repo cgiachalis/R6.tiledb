@@ -1,7 +1,7 @@
 Package: R6.tiledb
 Title: R6 Classes for TileDB Arrays and Groups
-Version: 0.3.6
-Date: 2026-10-30
+Version: 0.3.7
+Date: 2026-12-22
 Authors@R: c(
     person("Constantinos", "Giachalis", ,
     "26255858+cgiachalis@users.noreply.github.com", role = c("aut", "cre")),
@@ -43,4 +43,4 @@ Config/testthat/start-first: TileDBGroup
 Encoding: UTF-8
 Language: en-GB
 Roxygen: list(markdown = TRUE, old_usage = TRUE)
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2

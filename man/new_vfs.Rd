@@ -4,7 +4,7 @@
 \alias{new_vfs}
 \title{Create a new TileDB VFS}
 \usage{
-new_vfs(ctx = new_context())
+new_vfs(ctx)
 }
 \arguments{
 \item{ctx}{A TileDB Context (optional).}
