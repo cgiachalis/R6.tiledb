@@ -4,7 +4,8 @@
 \alias{vfs_dir_tree}
 \title{Print Directory Contents}
 \usage{
-vfs_dir_tree(uri, recursive = TRUE, vfs = NULL)
+vfs_dir_tree(uri, recursive = TRUE, vfs = NULL,
+  ctx = tiledb::tiledb_get_context())
 }
 \arguments{
 \item{uri}{URI path for the \code{TileDB} object.}
@@ -13,6 +14,8 @@ vfs_dir_tree(uri, recursive = TRUE, vfs = NULL)
 
 \item{vfs}{A \code{\link[tiledb:tiledb_vfs]{tiledb::tiledb_vfs()}} object. If \code{NULL}
 (default) will create a new VFS object.}
+
+\item{ctx}{Optional \code{\link[tiledb:tiledb_ctx]{tiledb::tiledb_ctx()}} object.}
 }
 \value{
 A character vector with file paths, invisibly.
