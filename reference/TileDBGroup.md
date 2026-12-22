@@ -37,7 +37,7 @@ An object of class `TileDBGroup`, `R6`.
   Access the `list` of group members.
 
   If TileDB group object is closed, it will be opened to get members and
-  close on exit.
+  closed on exit.
 
 ## Methods
 
@@ -128,7 +128,7 @@ The object, invisibly.
 Close the group object.
 
 All instantiated group members will be closed if opened, and before
-closing the group object.
+closing the group object. Also, the group time-stamps will be reset.
 
 #### Usage
 

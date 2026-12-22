@@ -8,7 +8,7 @@ configuration parameters.
 ## Usage
 
 ``` r
-new_vfs(ctx = new_context())
+new_vfs(ctx)
 ```
 
 ## Arguments

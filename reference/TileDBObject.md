@@ -200,7 +200,7 @@ kept opened until is closed by the user.
 - For scalar key, it returns the key metadata value; if nothing is found
   it returns `NULL`
 
-- For character vector, it returns `list` of metadata with valid keys
+- For character vector, it returns a `list` of metadata with valid keys
   only; if nothing is found it returns an empty `list`
 
 - For `NULL` (default), it returns a list of all metadata

@@ -7,7 +7,8 @@ with TileDB VFS.
 ## Usage
 
 ``` r
-vfs_dir_tree(uri, recursive = TRUE, vfs = NULL)
+vfs_dir_tree(uri, recursive = TRUE, vfs = NULL,
+  ctx = tiledb::tiledb_get_context())
 ```
 
 ## Arguments
@@ -25,6 +26,12 @@ vfs_dir_tree(uri, recursive = TRUE, vfs = NULL)
   A
   [`tiledb::tiledb_vfs()`](https://tiledb-inc.github.io/TileDB-R/reference/tiledb_vfs.html)
   object. If `NULL` (default) will create a new VFS object.
+
+- ctx:
+
+  Optional
+  [`tiledb::tiledb_ctx()`](https://tiledb-inc.github.io/TileDB-R/reference/tiledb_ctx.html)
+  object.
 
 ## Value
 

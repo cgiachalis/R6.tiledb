@@ -107,6 +107,8 @@ The object, invisibly.
 
 Close the object.
 
+Note that the array time-stamps will be reset.
+
 #### Usage
 
     TileDBArray$close()
@@ -123,9 +125,13 @@ Return a
 [tiledb::tiledb_array](https://tiledb-inc.github.io/TileDB-R/reference/tiledb_array.html)
 object.
 
-If a `query_type` not provided then it will be inherited from class
-mode; in case the class mode is `"CLOSED"`, then the query type defaults
-to `"READ"`.
+It constructs a
+[tiledb::tiledb_array](https://tiledb-inc.github.io/TileDB-R/reference/tiledb_array.html)
+object on a new array handle.
+
+If a `query_type` not provided, it will be inherited from class mode; in
+case the class mode is `"CLOSED"`, then the query type defaults to
+`"READ"`.
 
 #### Usage
 
