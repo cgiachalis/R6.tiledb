@@ -635,10 +635,9 @@ TileDBGroup <- R6::R6Class(
       members <- vector(mode = "list", length = count)
 
       for (i in seq_len(count)) {
-        members[[i]] <- setNames(
-          object = as.list(tiledb::tiledb_group_member(group_handle, i - 1L)),
-          nm = c("type", "uri", "name")
-        )
+        igrp <- as.list(tiledb::tiledb_group_member(group_handle, i - 1L))
+        names(igrp) <- c("type", "uri", "name")
+        members[[i]] <- igrp
       }
 
       # Key the list by group member name

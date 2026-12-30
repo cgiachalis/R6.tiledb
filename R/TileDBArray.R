@@ -206,9 +206,9 @@ TileDBArray <- R6::R6Class(
     #'
     dimensions = function() {
       dims <- tiledb::dimensions(self$schema())
-      setNames(dims, nm = vapply_char(dims, tiledb::name))
+      names(dims) <- vapply_char(dims, tiledb::name)
+      dims
     },
-
 
     #' @description Retrieve the array attributes.
     #'
