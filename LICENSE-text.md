@@ -1,4 +1,4 @@
 # License
 
-    YEAR: 2025-2026
+    YEAR: 2025-2027
     COPYRIGHT HOLDER: Constantinos Giachalis
